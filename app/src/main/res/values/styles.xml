@@ -40,7 +40,7 @@
         <item name="colorOnSurface">@color/lattice_on_surface</item>
         <item name="colorSurfaceVariant">@color/lattice_surface_variant</item>
         <item name="colorOnSurfaceVariant">@color/lattice_on_surface_variant</item>
-        <item name="itemBackground">@color/lattice_surface</item>
+        <item name="itemBackground">@color/lattice_background</item>
         <item name="android:textColorPrimary">@color/lattice_on_surface</item>
         <item name="android:textColorSecondary">@color/lattice_on_surface_variant</item>
         <item name="colorControlNormal">@color/lattice_outline</item>
@@ -102,7 +102,7 @@
         <item name="colorOnSurface">@color/lattice_dark_on_surface</item>
         <item name="colorSurfaceVariant">@color/lattice_dark_surface_variant</item>
         <item name="colorOnSurfaceVariant">@color/lattice_dark_on_surface_variant</item>
-        <item name="itemBackground">@color/lattice_dark_surface</item>
+        <item name="itemBackground">@color/lattice_dark_background</item>
         <item name="android:textColorPrimary">@color/lattice_dark_on_surface</item>
         <item name="android:textColorSecondary">@color/lattice_dark_on_surface_variant</item>
         <item name="colorControlNormal">@color/lattice_dark_on_surface_variant</item>
@@ -119,18 +119,22 @@
     <style name="AppBlackTheme" parent="Theme.AppCompat.NoActionBar">
         <item name="android:windowNoTitle">true</item>
         <item name="android:textColor">@color/white</item>
-
-        <item name="colorPrimary">@color/primary</item>
-        <item name="colorPrimaryDark">@color/primary_dark</item>
-        <item name="colorAccent">@color/accent_black</item>
-
+        <item name="colorPrimary">@color/lattice_dark_primary</item>
+        <item name="colorPrimaryDark">@color/black</item>
+        <item name="colorAccent">@color/lattice_mint</item>
+        <item name="colorSecondary">@color/lattice_mint</item>
+        <item name="colorSurface">@color/black</item>
+        <item name="colorPrimaryContainer">@color/lattice_dark_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/lattice_dark_on_primary_container</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="colorSurfaceVariant">@color/lattice_dark_surface</item>
+        <item name="colorOnSurfaceVariant">@color/lattice_dark_on_surface_variant</item>
         <item name="itemBackground">@color/black</item>
-
         <item name="android:textColorPrimary">@color/white</item>
-        <item name="android:textColorSecondary">@color/white</item>
-
-        <item name="colorControlNormal">@color/white</item>
-
+        <item name="android:textColorSecondary">@color/lattice_dark_on_surface_variant</item>
+        <item name="colorControlNormal">@color/lattice_dark_on_surface_variant</item>
+        <item name="colorControlActivated">@color/lattice_mint</item>
+        <item name="colorControlHighlight">@color/lattice_ripple</item>
         <item name="android:listViewStyle">@style/BlackListView</item>
         <item name="tint">@color/white</item>
     </style>
@@ -272,6 +276,7 @@
         <item name="android:minHeight">40dp</item>
         <item name="android:paddingLeft">14dp</item>
         <item name="android:paddingRight">14dp</item>
+        <item name="android:stateListAnimator">@animator/lattice_press_scale</item>
     </style>
     <style name="LatticeAppLabel" parent="TextAppearance.AppCompat.Medium">
         <item name="android:textColor">?android:attr/textColorPrimary</item>

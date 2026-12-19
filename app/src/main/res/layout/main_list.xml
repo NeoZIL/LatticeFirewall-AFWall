@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:animateLayoutChanges="true"
     android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
     <LinearLayout
         android:layout_width="match_parent" android:layout_height="wrap_content"
@@ -10,11 +11,14 @@
         android:paddingStart="12dp" android:paddingEnd="8dp"
         android:paddingTop="10dp" android:paddingBottom="10dp">
         <ImageView android:id="@+id/itemicon" android:layout_width="44dp" android:layout_height="44dp"
-            android:layout_marginEnd="12dp" android:contentDescription="@null" android:scaleType="fitCenter" />
+            android:layout_marginEnd="12dp" android:contentDescription="@null" android:scaleType="fitCenter"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:stateListAnimator="@animator/lattice_press_scale" />
         <TextView android:id="@+id/itemtext" style="@style/LatticeAppLabel"
             android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
             android:ellipsize="end" android:gravity="center_vertical" android:maxLines="2"
-            android:minWidth="48dp" android:textIsSelectable="false" />
+            android:minWidth="48dp" android:textIsSelectable="false"
+            android:background="?attr/selectableItemBackground" />
         <HorizontalScrollView android:layout_width="90dp" android:layout_height="44dp"
             android:fillViewport="false" android:overScrollMode="never" android:scrollbars="none">
             <LinearLayout android:layout_width="wrap_content" android:layout_height="match_parent"
@@ -22,7 +26,7 @@
                 <CheckBox android:id="@+id/itemcheck_lan" android:layout_width="42dp" android:layout_height="42dp"
                     android:background="@drawable/lattice_network_chip" android:button="@drawable/ic_lan"
                     android:buttonTint="@color/lattice_control_tint" android:gravity="center"
-                    android:minWidth="0dp" android:minHeight="0dp" android:padding="0dp" android:visibility="gone" />
+                    android:minWidth="0dp" android:minHeight="0dp" android:padding="0dp" android:stateListAnimator="@animator/lattice_press_scale" android:visibility="gone" />
                 <CheckBox android:id="@+id/itemcheck_wifi" android:layout_width="42dp" android:layout_height="42dp"
                     android:background="@drawable/lattice_network_chip" android:button="@drawable/lattice_wifi_icon"
                     android:buttonTint="@color/lattice_control_tint" android:gravity="center"
