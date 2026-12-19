@@ -1,20 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="48dp"
-    android:height="48dp"
-    android:viewportWidth="108"
-    android:viewportHeight="108">
-    <path android:fillColor="#F2FAF6" android:pathData="M0,0H108V108H0Z"/>
-    <path android:fillColor="#79D1EC" android:pathData="M67,0H108V54C99,44 91,39 81,32C72,26 68,16 67,0Z"/>
-    <path android:fillColor="#7ADFC4" android:pathData="M0,57C15,62 20,75 28,84C36,94 48,101 56,108H0Z"/>
-    <path android:fillColor="#006B60"
-        android:pathData="M54,14C44,21 33,25 21,29C19.8,29.4 19,30.5 19,31.8V49C19,70 33,85 54,98C75,85 89,70 89,49V31.8C89,30.5 88.2,29.4 87,29C75,25 64,21 54,14Z"/>
-    <path android:fillColor="#F2FAF6"
-        android:pathData="M54,22C45,28 35,31 27,34V49C27,65 37,77 54,88C71,77 81,65 81,49V34C73,31 63,28 54,22Z"/>
-    <path android:fillColor="#079982"
-        android:pathData="M34,39H48C50.5,39 52,40.5 52,43V48C52,50.5 50.5,52 48,52H34C31.5,52 30,50.5 30,48V43C30,40.5 31.5,39 34,39ZM59,39H74C76.5,39 78,40.5 78,43V48C78,50.5 76.5,52 74,52H59C56.5,52 55,50.5 55,48V43C55,40.5 56.5,39 59,39ZM31,55H43C45,55 46,56.2 46,58V62C46,64 45,65 43,65H31C29,65 28,64 28,62V58C28,56.2 29,55 31,55ZM51,55H67C69,55 70,56.2 70,58V62C70,64 69,65 67,65H51C49,65 48,64 48,62V58C48,56.2 51,55ZM36,68H53C55,68 56,69.2 56,71V74C56,76 55,77 53,77H36C34,77 33,76 33,74V71C33,69.2 36,68 36,68Z"/>
-    <path android:fillColor="#27C5A4"
-        android:pathData="M72,51C78,57 84,65 84,73C84,83 76,90 66,90C56,90 49,83 49,74C49,66 55,59 62,51C62,57 65,62 68,65C68,60 70,55 72,51Z"/>
-    <path android:fillColor="#F2FAF6"
-        android:pathData="M69,67C72,71 74,75 74,78C74,83 71,86 66,86C61,86 58,82 58,78C58,74 61,70 65,66C65,70 67,72 69,74C69,72 69,69 69,67Z"/>
-</vector>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/lattice_icon_background"/>
+    <item android:drawable="@drawable/lattice_icon_foreground"/>
+</layer-list>
