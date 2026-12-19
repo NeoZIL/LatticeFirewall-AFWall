@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="fill_parent"
     android:layout_height="fill_parent"
     android:duplicateParentState="false"
@@ -11,9 +12,9 @@
     <androidx.appcompat.widget.Toolbar
         android:id="@+id/rule_toolbar"
         android:layout_width="match_parent"
-        android:layout_height="?attr/actionBarSize"
-        android:background="?attr/colorPrimary"
-        android:minHeight="?attr/actionBarSize" />
+        android:layout_height="68dp"
+        android:background="?attr/colorSurface"
+        android:minHeight="68dp" />
 
     <!-- The empty text lies over the list, so pull to refresh still works on an empty log (#1525).
          It is not clickable: touches go through to the list below. -->

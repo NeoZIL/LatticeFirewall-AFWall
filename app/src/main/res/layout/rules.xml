@@ -11,9 +11,10 @@
     <androidx.appcompat.widget.Toolbar
         android:id="@+id/rule_toolbar"
         android:layout_width="match_parent"
-        android:layout_height="?attr/actionBarSize"
-        android:minHeight="?attr/actionBarSize"
-        android:background="?attr/colorPrimary" />
+        android:layout_height="68dp"
+        android:minHeight="68dp"
+        android:background="?attr/colorSurface"
+        app:titleTextColor="?attr/colorOnSurface" />
 
         <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
             android:id="@+id/ruleScrollView"
@@ -31,7 +32,10 @@
                     android:id="@+id/rules"
                     android:layout_width="fill_parent"
                     android:layout_height="wrap_content"
-                    android:typeface="monospace" />
+                    android:typeface="monospace"
+                    android:background="?attr/colorSurfaceVariant"
+                    android:textColor="?attr/colorOnSurface"
+                    android:padding="16dp" />
 
             </LinearLayout>
         </ScrollView>

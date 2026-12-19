@@ -7,10 +7,11 @@
     android:layout_marginBottom="2dp"
     android:layout_marginLeft="8dp"
     android:layout_marginRight="8dp"
-    android:layout_marginTop="4dp"
-    card_view:cardCornerRadius="8dp"
-    card_view:cardElevation="3dp"
-    card_view:cardUseCompatPadding="true">
+    android:layout_marginTop="6dp"
+    card_view:cardCornerRadius="20dp"
+    card_view:cardElevation="0dp"
+    card_view:cardBackgroundColor="?attr/colorSurface"
+    card_view:cardUseCompatPadding="false">
 
     <LinearLayout
         android:layout_width="match_parent"
