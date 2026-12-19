@@ -101,42 +101,42 @@
                 android:background="@drawable/lattice_header_action" android:clickable="true"
                 android:contentDescription="@string/lan_title" android:padding="10dp"
                 android:stateListAnimator="@animator/lattice_press_scale" android:src="@drawable/ic_lan"
-                android:tint="?attr/colorControlNormal" android:visibility="gone" />
+                app:tint="?attr/colorControlNormal" android:visibility="gone" />
             <ImageView android:id="@+id/img_wifi" android:layout_width="42dp" android:layout_height="42dp"
                 android:background="@drawable/lattice_header_action" android:clickable="true"
                 android:contentDescription="@string/wifi" android:padding="10dp"
                 android:stateListAnimator="@animator/lattice_press_scale" android:src="@drawable/lattice_wifi_icon"
-                android:tint="?attr/colorControlNormal" />
+                app:tint="?attr/colorControlNormal" />
             <ImageView android:id="@+id/img_3g" android:layout_width="42dp" android:layout_height="42dp"
                 android:layout_marginStart="4dp" android:background="@drawable/lattice_header_action"
                 android:clickable="true" android:contentDescription="@string/data" android:padding="10dp"
                 android:stateListAnimator="@animator/lattice_press_scale"
-                android:src="@drawable/lattice_cellular_icon" android:tint="?attr/colorControlNormal" />
+                android:src="@drawable/lattice_cellular_icon" app:tint="?attr/colorControlNormal" />
             <ImageView android:id="@+id/img_roam" android:layout_width="42dp" android:layout_height="42dp"
                 android:background="@drawable/lattice_header_action" android:clickable="true"
                 android:contentDescription="@string/roaming" android:padding="10dp"
                 android:stateListAnimator="@animator/lattice_press_scale" android:src="@drawable/ic_roam"
-                android:tint="?attr/colorControlNormal" android:visibility="gone" />
+                app:tint="?attr/colorControlNormal" android:visibility="gone" />
             <ImageView android:id="@+id/img_vpn" android:layout_width="42dp" android:layout_height="42dp"
                 android:background="@drawable/lattice_header_action" android:clickable="true"
                 android:contentDescription="@string/vpn_profile" android:padding="10dp"
                 android:stateListAnimator="@animator/lattice_press_scale" android:src="@drawable/ic_vpn"
-                android:tint="?attr/colorControlNormal" android:visibility="gone" />
+                app:tint="?attr/colorControlNormal" android:visibility="gone" />
             <ImageView android:id="@+id/img_tether" android:layout_width="42dp" android:layout_height="42dp"
                 android:background="@drawable/lattice_header_action" android:clickable="true"
                 android:contentDescription="@string/tether_profile" android:padding="10dp"
                 android:stateListAnimator="@animator/lattice_press_scale" android:src="@drawable/ic_tether"
-                android:tint="?attr/colorControlNormal" android:visibility="gone" />
+                app:tint="?attr/colorControlNormal" android:visibility="gone" />
             <ImageView android:id="@+id/img_tor" android:layout_width="42dp" android:layout_height="42dp"
                 android:background="@drawable/lattice_header_action" android:clickable="true"
                 android:contentDescription="@string/tor_profile" android:padding="10dp"
                 android:stateListAnimator="@animator/lattice_press_scale" android:src="@drawable/ic_tor"
-                android:tint="?attr/colorControlNormal" android:visibility="gone" />
+                app:tint="?attr/colorControlNormal" android:visibility="gone" />
             <ImageView android:id="@+id/img_action" android:layout_width="42dp" android:layout_height="42dp"
                 android:layout_marginStart="8dp" android:background="@drawable/lattice_header_action"
                 android:clickable="true" android:contentDescription="@string/legend_action" android:padding="10dp"
                 android:stateListAnimator="@animator/lattice_press_scale"
-                android:src="@drawable/ic_settings" android:tint="?attr/colorControlNormal" />
+                android:src="@drawable/ic_settings" app:tint="?attr/colorControlNormal" />
         </LinearLayout>
         <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@+id/swipe_container"
             android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
