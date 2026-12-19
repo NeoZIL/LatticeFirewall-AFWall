@@ -78,7 +78,13 @@
 
         <!-- Explicit checkbox style -->
         <item name="checkboxStyle">@style/HighContrastCheckBox</item>
-    </style>
+    
+        <item name="colorSurface">@color/white</item>
+        <item name="colorSurfaceVariant">@color/white</item>
+        <item name="colorOnSurface">@color/black</item>
+        <item name="colorOnSurfaceVariant">@color/black</item>
+        <item name="colorPrimaryContainer">@color/white</item>
+        <item name="colorOnPrimaryContainer">@color/black</item></style>
 
     <!-- High contrast checkbox style for e-paper displays -->
     <style name="HighContrastCheckBox" parent="Widget.AppCompat.CompoundButton.CheckBox">
@@ -152,7 +158,14 @@
         <item name="colorControlNormal">@color/white</item>
         <item name="android:listViewStyle">@style/AmberListView</item>
         <item name="tint">@color/white</item>
-    </style>
+    
+        <item name="colorSurface">@color/theme_amber_background</item>
+        <item name="colorSurfaceVariant">@color/theme_amber_background</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="colorOnSurfaceVariant">@color/white</item>
+        <item name="colorPrimaryContainer">@color/theme_amber_primary</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+        <item name="colorControlActivated">@color/theme_amber_accent</item></style>
 
     <style name="AppOceanTheme" parent="Theme.AppCompat.NoActionBar">
         <item name="android:windowNoTitle">true</item>
@@ -166,7 +179,14 @@
         <item name="colorControlNormal">@color/white</item>
         <item name="android:listViewStyle">@style/OceanListView</item>
         <item name="tint">@color/white</item>
-    </style>
+    
+        <item name="colorSurface">@color/theme_ocean_background</item>
+        <item name="colorSurfaceVariant">@color/theme_ocean_background</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="colorOnSurfaceVariant">@color/white</item>
+        <item name="colorPrimaryContainer">@color/theme_ocean_primary</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+        <item name="colorControlActivated">@color/theme_ocean_accent</item></style>
 
     <style name="AppForestTheme" parent="Theme.AppCompat.NoActionBar">
         <item name="android:windowNoTitle">true</item>
@@ -180,7 +200,14 @@
         <item name="colorControlNormal">@color/white</item>
         <item name="android:listViewStyle">@style/ForestListView</item>
         <item name="tint">@color/white</item>
-    </style>
+    
+        <item name="colorSurface">@color/theme_forest_background</item>
+        <item name="colorSurfaceVariant">@color/theme_forest_background</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="colorOnSurfaceVariant">@color/white</item>
+        <item name="colorPrimaryContainer">@color/theme_forest_primary</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+        <item name="colorControlActivated">@color/theme_forest_accent</item></style>
 
     <style name="AppSlateTheme" parent="Theme.AppCompat.NoActionBar">
         <item name="android:windowNoTitle">true</item>
@@ -194,7 +221,14 @@
         <item name="colorControlNormal">@color/white</item>
         <item name="android:listViewStyle">@style/SlateListView</item>
         <item name="tint">@color/white</item>
-    </style>
+    
+        <item name="colorSurface">@color/theme_slate_background</item>
+        <item name="colorSurfaceVariant">@color/theme_slate_background</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="colorOnSurfaceVariant">@color/white</item>
+        <item name="colorPrimaryContainer">@color/theme_slate_primary</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+        <item name="colorControlActivated">@color/theme_slate_accent</item></style>
 
     <style name="AppPlumTheme" parent="Theme.AppCompat.NoActionBar">
         <item name="android:windowNoTitle">true</item>
@@ -208,7 +242,14 @@
         <item name="colorControlNormal">@color/white</item>
         <item name="android:listViewStyle">@style/PlumListView</item>
         <item name="tint">@color/white</item>
-    </style>
+    
+        <item name="colorSurface">@color/theme_plum_background</item>
+        <item name="colorSurfaceVariant">@color/theme_plum_background</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="colorOnSurfaceVariant">@color/white</item>
+        <item name="colorPrimaryContainer">@color/theme_plum_primary</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+        <item name="colorControlActivated">@color/theme_plum_accent</item></style>
 
     <style name="DarkListView" parent="@android:style/Widget.ListView">
         <item name="android:background">@color/dark_bg</item>

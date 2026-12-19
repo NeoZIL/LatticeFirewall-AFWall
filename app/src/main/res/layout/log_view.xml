@@ -14,7 +14,8 @@
         android:layout_width="match_parent"
         android:layout_height="68dp"
         android:background="?attr/colorSurface"
-        android:minHeight="68dp" />
+        android:minHeight="68dp" 
+        app:titleTextColor="?attr/colorOnSurface"/>
 
     <!-- The empty text lies over the list, so pull to refresh still works on an empty log (#1525).
          It is not clickable: touches go through to the list below. -->

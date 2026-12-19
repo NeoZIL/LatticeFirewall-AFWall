@@ -12,7 +12,8 @@
         android:layout_width="match_parent"
         android:layout_height="68dp"
         android:background="?attr/colorSurface"
-        android:minHeight="68dp" />
+        android:minHeight="68dp" 
+        app:titleTextColor="?attr/colorOnSurface"/>
 
     <ScrollView
         android:layout_width="match_parent"
