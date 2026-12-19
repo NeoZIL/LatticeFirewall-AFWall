@@ -2,7 +2,7 @@ name: Android CI
 
 on:
   push:
-    branches: [ beta ]
+    branches: [ beta, lattice-ui ]
   pull_request:
     branches: [ beta ]
   workflow_dispatch:
