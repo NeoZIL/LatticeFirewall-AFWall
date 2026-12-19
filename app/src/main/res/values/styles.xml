@@ -35,6 +35,8 @@
         <item name="colorAccent">@color/lattice_primary</item>
         <item name="colorSecondary">@color/lattice_secondary</item>
         <item name="colorSurface">@color/lattice_surface</item>
+        <item name="colorPrimaryContainer">@color/lattice_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/lattice_on_primary_container</item>
         <item name="colorOnSurface">@color/lattice_on_surface</item>
         <item name="colorSurfaceVariant">@color/lattice_surface_variant</item>
         <item name="colorOnSurfaceVariant">@color/lattice_on_surface_variant</item>
@@ -95,6 +97,8 @@
         <item name="colorAccent">@color/lattice_mint</item>
         <item name="colorSecondary">@color/lattice_mint</item>
         <item name="colorSurface">@color/lattice_dark_surface</item>
+        <item name="colorPrimaryContainer">@color/lattice_dark_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/lattice_dark_on_primary_container</item>
         <item name="colorOnSurface">@color/lattice_dark_on_surface</item>
         <item name="colorSurfaceVariant">@color/lattice_dark_surface_variant</item>
         <item name="colorOnSurfaceVariant">@color/lattice_dark_on_surface_variant</item>

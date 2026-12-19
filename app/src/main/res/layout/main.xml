@@ -1,223 +1,141 @@
 <?xml version="1.0" encoding="utf-8"?>
-
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/mainlayout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="?attr/colorPrimaryDark"
+    android:background="?attr/itemBackground"
     android:fitsSystemWindows="true">
-
-    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:background="?attr/itemBackground"
-        android:duplicateParentState="false"
         android:orientation="vertical">
-
         <androidx.appcompat.widget.Toolbar
             android:id="@+id/main_toolbar"
             android:layout_width="match_parent"
-            android:layout_height="?attr/actionBarSize"
-            android:background="?attr/colorPrimary"
-            android:minHeight="?attr/actionBarSize" />
-
+            android:layout_height="68dp"
+            android:minHeight="68dp"
+            android:background="?attr/colorSurface"
+            android:elevation="0dp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            app:titleTextColor="?attr/colorOnSurface" />
         <LinearLayout
             android:id="@+id/profileOption"
-            android:layout_width="fill_parent"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:paddingTop="10dp"
-            android:paddingBottom="10dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/lattice_detail_panel"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="12dp"
             android:visibility="gone">
-
             <TextView
                 android:id="@+id/profileText"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:paddingLeft="10dp"
+                android:layout_marginEnd="12dp"
                 android:text="@string/profiles"
+                android:textColor="?attr/colorOnSurface"
                 android:textStyle="bold" />
-
             <Spinner
                 android:id="@+id/profileGroup"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content" />
-
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
         </LinearLayout>
-
         <LinearLayout
             android:id="@+id/filerOption"
-            android:layout_width="fill_parent"
-            android:layout_height="wrap_content"
-            android:paddingTop="10dp"
-            android:paddingBottom="10dp"
-            android:visibility="visible">
-
-            <RadioGroup
-                android:id="@+id/appFilterGroup"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:orientation="horizontal">
-
-                <RadioButton
-                    android:id="@+id/rpkg_all"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:checked="true"
-                    android:text="@string/pkg_all" />
-
-                <RadioButton
-                    android:id="@+id/rpkg_core"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/pkg_core" />
-
-                <RadioButton
-                    android:id="@+id/rpkg_sys"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/pkg_sys" />
-
-                <RadioButton
-                    android:id="@+id/rpkg_user"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/pkg_user" />
-            </RadioGroup>
-
-        </LinearLayout>
-
-
-        <LinearLayout
-            android:layout_width="fill_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="7px"
-            android:layout_marginBottom="7px"
-            android:padding="0px">
-
-            <ImageView
-                android:id="@+id/imageHolder"
-                android:layout_width="40dp"
-                android:layout_height="fill_parent" />
-
-            <ImageView
-                android:id="@+id/img_lan"
-                android:layout_width="32dp"
-                android:layout_height="24dp"
-                android:clickable="true"
-                android:contentDescription="@string/lan_title"
-                android:src="@drawable/ic_lan"
-                android:visibility="gone"></ImageView>
-
-            <ImageView
-                android:id="@+id/img_wifi"
-                android:layout_width="32dp"
-                android:layout_height="24dp"
-                android:clickable="true"
-                android:contentDescription="@string/wifi"
-                android:src="@drawable/ic_wifi"></ImageView>
-
-            <ImageView
-                android:id="@+id/img_3g"
-                android:layout_width="32dp"
-                android:layout_height="24dp"
-                android:clickable="true"
-                android:contentDescription="@string/data"
-                android:src="@drawable/ic_mobiledata"></ImageView>
-
-            <ImageView
-                android:id="@+id/img_roam"
-                android:layout_width="32dp"
-                android:layout_height="24dp"
-                android:clickable="true"
-                android:contentDescription="@string/roaming"
-
-                android:src="@drawable/ic_roam"
-                android:visibility="gone"></ImageView>
-
-            <ImageView
-                android:id="@+id/img_vpn"
-                android:layout_width="32dp"
-                android:layout_height="24dp"
-                android:clickable="true"
-                android:contentDescription="@string/vpn_profile"
-                android:src="@drawable/ic_vpn"
-
-                android:visibility="gone"></ImageView>
-
-            <ImageView
-                android:id="@+id/img_tether"
-                android:layout_width="32dp"
-                android:layout_height="24dp"
-                android:clickable="true"
-                android:contentDescription="@string/tether_profile"
-                android:src="@drawable/ic_tether"
-                android:visibility="gone"/>
-
-            <ImageView
-                android:id="@+id/img_tor"
-                android:layout_width="32dp"
-                android:layout_height="24dp"
-                android:clickable="true"
-                android:contentDescription="@string/tor_profile"
-                android:src="@drawable/ic_tor"
-
-                android:visibility="gone"></ImageView>
-
-
-            <ImageView
-                android:id="@+id/img_action"
-                android:layout_width="32dp"
-                android:layout_height="24dp"
-                android:clickable="true"
-                android:contentDescription="@string/legend_action"
-
-                android:src="@drawable/ic_settings"></ImageView>
-
-
-            <!-- <ImageView
-                android:id="@+id/img_invert"
-                android:layout_width="24dp"
-                android:layout_height="18dp"
-                android:clickable="true"
-                android:contentDescription="@string/invert_all"
-                android:src="@drawable/ic_invert"></ImageView>
-
-            <ImageView
-                android:id="@+id/img_clone"
-                android:layout_width="24dp"
-                android:layout_height="18dp"
-                android:clickable="true"
-                android:contentDescription="@string/legend_clone"
-
-                android:src="@drawable/ic_clone"></ImageView>
-
-            <ImageView
-                android:id="@+id/img_reset"
-                android:layout_width="24dp"
-                android:layout_height="18dp"
-                android:clickable="true"
-                android:contentDescription="@string/legend_clear"
-
-                android:src="@drawable/ic_clean"></ImageView>
-
-            -->
-        </LinearLayout>
-
-        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout xmlns:android="http://schemas.android.com/apk/res/android"
-            android:id="@+id/swipe_container"
             android:layout_width="match_parent"
-            android:layout_height="match_parent">
-
-            <ListView
-                android:id="@+id/listview"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="8dp"
+            android:visibility="visible">
+            <HorizontalScrollView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:divider="@drawable/list_divider"
-                android:dividerHeight="1px"
-                android:fastScrollEnabled="true"></ListView>
-
-
+                android:fillViewport="false"
+                android:overScrollMode="never"
+                android:scrollbars="none">
+                <RadioGroup
+                    android:id="@+id/appFilterGroup"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/lattice_filter_group"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="4dp">
+                    <RadioButton android:id="@+id/rpkg_all" style="@style/LatticeFilterRadioButton"
+                        android:layout_width="wrap_content" android:layout_height="40dp"
+                        android:checked="true" android:text="@string/pkg_all" />
+                    <RadioButton android:id="@+id/rpkg_core" style="@style/LatticeFilterRadioButton"
+                        android:layout_width="wrap_content" android:layout_height="40dp"
+                        android:text="@string/pkg_core" />
+                    <RadioButton android:id="@+id/rpkg_sys" style="@style/LatticeFilterRadioButton"
+                        android:layout_width="wrap_content" android:layout_height="40dp"
+                        android:text="@string/pkg_sys" />
+                    <RadioButton android:id="@+id/rpkg_user" style="@style/LatticeFilterRadioButton"
+                        android:layout_width="wrap_content" android:layout_height="40dp"
+                        android:text="@string/pkg_user" />
+                </RadioGroup>
+            </HorizontalScrollView>
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="4dp">
+            <ImageView android:id="@+id/imageHolder" android:layout_width="56dp" android:layout_height="40dp" />
+            <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+            <ImageView android:id="@+id/img_lan" android:layout_width="42dp" android:layout_height="42dp"
+                android:background="@drawable/lattice_header_action" android:clickable="true"
+                android:contentDescription="@string/lan_title" android:padding="10dp" android:src="@drawable/ic_lan"
+                android:tint="?attr/colorControlNormal" android:visibility="gone" />
+            <ImageView android:id="@+id/img_wifi" android:layout_width="42dp" android:layout_height="42dp"
+                android:background="@drawable/lattice_header_action" android:clickable="true"
+                android:contentDescription="@string/wifi" android:padding="10dp" android:src="@drawable/lattice_wifi_icon"
+                android:tint="?attr/colorControlNormal" />
+            <ImageView android:id="@+id/img_3g" android:layout_width="42dp" android:layout_height="42dp"
+                android:layout_marginStart="4dp" android:background="@drawable/lattice_header_action"
+                android:clickable="true" android:contentDescription="@string/data" android:padding="10dp"
+                android:src="@drawable/lattice_cellular_icon" android:tint="?attr/colorControlNormal" />
+            <ImageView android:id="@+id/img_roam" android:layout_width="42dp" android:layout_height="42dp"
+                android:background="@drawable/lattice_header_action" android:clickable="true"
+                android:contentDescription="@string/roaming" android:padding="10dp" android:src="@drawable/ic_roam"
+                android:tint="?attr/colorControlNormal" android:visibility="gone" />
+            <ImageView android:id="@+id/img_vpn" android:layout_width="42dp" android:layout_height="42dp"
+                android:background="@drawable/lattice_header_action" android:clickable="true"
+                android:contentDescription="@string/vpn_profile" android:padding="10dp" android:src="@drawable/ic_vpn"
+                android:tint="?attr/colorControlNormal" android:visibility="gone" />
+            <ImageView android:id="@+id/img_tether" android:layout_width="42dp" android:layout_height="42dp"
+                android:background="@drawable/lattice_header_action" android:clickable="true"
+                android:contentDescription="@string/tether_profile" android:padding="10dp" android:src="@drawable/ic_tether"
+                android:tint="?attr/colorControlNormal" android:visibility="gone" />
+            <ImageView android:id="@+id/img_tor" android:layout_width="42dp" android:layout_height="42dp"
+                android:background="@drawable/lattice_header_action" android:clickable="true"
+                android:contentDescription="@string/tor_profile" android:padding="10dp" android:src="@drawable/ic_tor"
+                android:tint="?attr/colorControlNormal" android:visibility="gone" />
+            <ImageView android:id="@+id/img_action" android:layout_width="42dp" android:layout_height="42dp"
+                android:layout_marginStart="8dp" android:background="@drawable/lattice_header_action"
+                android:clickable="true" android:contentDescription="@string/legend_action" android:padding="10dp"
+                android:src="@drawable/ic_settings" android:tint="?attr/colorControlNormal" />
+        </LinearLayout>
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@+id/swipe_container"
+            android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+            <ListView android:id="@+id/listview" android:layout_width="match_parent" android:layout_height="match_parent"
+                android:clipToPadding="false" android:divider="@android:color/transparent" android:dividerHeight="0dp"
+                android:fastScrollEnabled="true" android:layoutAnimation="@anim/lattice_list_enter"
+                android:paddingTop="2dp" android:paddingBottom="20dp" android:scrollbarStyle="outsideOverlay" />
         </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
     </LinearLayout>
 </FrameLayout>
-
