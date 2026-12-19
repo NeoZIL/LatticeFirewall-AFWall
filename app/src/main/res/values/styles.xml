@@ -27,26 +27,33 @@
     <style name="TextMedium" parent="@android:style/TextAppearance.DeviceDefault.Medium" />
 
 
-    <style name="AppLightTheme" parent="Theme.AppCompat.Light.NoActionBar">
+    <style name="AppLightTheme" parent="Theme.Material3.Light.NoActionBar">
         <item name="android:windowNoTitle">true</item>
-        <item name="android:textColor">@color/black</item>
-
-
-        <item name="colorPrimary">@color/primary</item>
-        <item name="colorPrimaryDark">@color/primary_dark</item>
-        <item name="colorAccent">@color/black</item>
-
-        <item name="itemBackground">@color/white</item>
-
-        <item name="android:textColorPrimary">@color/black</item>
-        <item name="android:textColorSecondary">@color/black</item>
-
-        <item name="colorControlNormal">@color/black</item>
-        <item name="tint">@color/black</item>
+        <item name="android:textColor">@color/lattice_on_surface</item>
+        <item name="colorPrimary">@color/lattice_primary</item>
+        <item name="colorPrimaryDark">@color/lattice_primary_dark</item>
+        <item name="colorAccent">@color/lattice_primary</item>
+        <item name="colorSecondary">@color/lattice_secondary</item>
+        <item name="colorSurface">@color/lattice_surface</item>
+        <item name="colorPrimaryContainer">@color/lattice_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/lattice_on_primary_container</item>
+        <item name="colorOnSurface">@color/lattice_on_surface</item>
+        <item name="colorSurfaceVariant">@color/lattice_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/lattice_on_surface_variant</item>
+        <item name="itemBackground">@color/lattice_background</item>
+        <item name="android:textColorPrimary">@color/lattice_on_surface</item>
+        <item name="android:textColorSecondary">@color/lattice_on_surface_variant</item>
+        <item name="colorControlNormal">@color/lattice_outline</item>
+        <item name="colorControlActivated">@color/lattice_primary</item>
+        <item name="colorControlHighlight">@color/lattice_ripple</item>
+        <item name="tint">@color/lattice_on_surface</item>
+        <item name="android:statusBarColor">@color/lattice_background</item>
+        <item name="android:navigationBarColor">@color/lattice_background</item>
+        <item name="android:windowLightStatusBar">true</item>
     </style>
 
     <!-- High-contrast light theme for E-paper displays (Issue #1308) -->
-    <style name="AppLightHighContrastTheme" parent="Theme.AppCompat.Light.NoActionBar">
+    <style name="AppLightHighContrastTheme" parent="Theme.Material3.Light.NoActionBar">
         <item name="android:windowNoTitle">true</item>
         <item name="android:textColor">@color/black</item>
 
@@ -71,7 +78,13 @@
 
         <!-- Explicit checkbox style -->
         <item name="checkboxStyle">@style/HighContrastCheckBox</item>
-    </style>
+    
+        <item name="colorSurface">@color/white</item>
+        <item name="colorSurfaceVariant">@color/white</item>
+        <item name="colorOnSurface">@color/black</item>
+        <item name="colorOnSurfaceVariant">@color/black</item>
+        <item name="colorPrimaryContainer">@color/white</item>
+        <item name="colorOnPrimaryContainer">@color/black</item></style>
 
     <!-- High contrast checkbox style for e-paper displays -->
     <style name="HighContrastCheckBox" parent="Widget.AppCompat.CompoundButton.CheckBox">
@@ -82,49 +95,58 @@
     <!-- Dark style for all standard Locale and Locale plug-in Activity instances -->
     <style name="Theme.Locale.Dark" parent="android:Theme" />
 
-    <style name="AppDarkTheme" parent="Theme.AppCompat.NoActionBar">
+    <style name="AppDarkTheme" parent="Theme.Material3.Dark.NoActionBar">
         <item name="android:windowNoTitle">true</item>
-        <item name="android:textColor">@color/white</item>
-
-        <item name="colorPrimary">@color/primary</item>
-        <item name="colorPrimaryDark">@color/primary_dark</item>
-        <item name="colorAccent">@color/accent_dark</item>
-
-        <item name="itemBackground">@color/dark_bg</item>
-
-        <item name="android:textColorPrimary">@color/white</item>
-        <item name="android:textColorSecondary">@color/white</item>
-
-        <item name="colorControlNormal">@color/white</item>
-
+        <item name="android:textColor">@color/lattice_dark_on_surface</item>
+        <item name="colorPrimary">@color/lattice_dark_primary</item>
+        <item name="colorPrimaryDark">@color/lattice_dark_background</item>
+        <item name="colorAccent">@color/lattice_mint</item>
+        <item name="colorSecondary">@color/lattice_mint</item>
+        <item name="colorSurface">@color/lattice_dark_surface</item>
+        <item name="colorPrimaryContainer">@color/lattice_dark_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/lattice_dark_on_primary_container</item>
+        <item name="colorOnSurface">@color/lattice_dark_on_surface</item>
+        <item name="colorSurfaceVariant">@color/lattice_dark_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/lattice_dark_on_surface_variant</item>
+        <item name="itemBackground">@color/lattice_dark_background</item>
+        <item name="android:textColorPrimary">@color/lattice_dark_on_surface</item>
+        <item name="android:textColorSecondary">@color/lattice_dark_on_surface_variant</item>
+        <item name="colorControlNormal">@color/lattice_dark_on_surface_variant</item>
+        <item name="colorControlActivated">@color/lattice_mint</item>
+        <item name="colorControlHighlight">@color/lattice_ripple</item>
         <item name="android:listViewStyle">@style/DarkListView</item>
-        <item name="tint">@color/white</item>
-
+        <item name="tint">@color/lattice_dark_on_surface</item>
+        <item name="android:statusBarColor">@color/lattice_dark_background</item>
+        <item name="android:navigationBarColor">@color/lattice_dark_background</item>
     </style>
 
 
 
-    <style name="AppBlackTheme" parent="Theme.AppCompat.NoActionBar">
+    <style name="AppBlackTheme" parent="Theme.Material3.Dark.NoActionBar">
         <item name="android:windowNoTitle">true</item>
         <item name="android:textColor">@color/white</item>
-
-        <item name="colorPrimary">@color/primary</item>
-        <item name="colorPrimaryDark">@color/primary_dark</item>
-        <item name="colorAccent">@color/accent_black</item>
-
+        <item name="colorPrimary">@color/lattice_dark_primary</item>
+        <item name="colorPrimaryDark">@color/black</item>
+        <item name="colorAccent">@color/lattice_mint</item>
+        <item name="colorSecondary">@color/lattice_mint</item>
+        <item name="colorSurface">@color/black</item>
+        <item name="colorPrimaryContainer">@color/lattice_dark_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/lattice_dark_on_primary_container</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="colorSurfaceVariant">@color/lattice_dark_surface</item>
+        <item name="colorOnSurfaceVariant">@color/lattice_dark_on_surface_variant</item>
         <item name="itemBackground">@color/black</item>
-
         <item name="android:textColorPrimary">@color/white</item>
-        <item name="android:textColorSecondary">@color/white</item>
-
-        <item name="colorControlNormal">@color/white</item>
-
+        <item name="android:textColorSecondary">@color/lattice_dark_on_surface_variant</item>
+        <item name="colorControlNormal">@color/lattice_dark_on_surface_variant</item>
+        <item name="colorControlActivated">@color/lattice_mint</item>
+        <item name="colorControlHighlight">@color/lattice_ripple</item>
         <item name="android:listViewStyle">@style/BlackListView</item>
         <item name="tint">@color/white</item>
     </style>
 
 
-    <style name="AppAmberTheme" parent="Theme.AppCompat.NoActionBar">
+    <style name="AppAmberTheme" parent="Theme.Material3.Dark.NoActionBar">
         <item name="android:windowNoTitle">true</item>
         <item name="android:textColor">@color/white</item>
         <item name="colorPrimary">@color/theme_amber_primary</item>
@@ -136,9 +158,16 @@
         <item name="colorControlNormal">@color/white</item>
         <item name="android:listViewStyle">@style/AmberListView</item>
         <item name="tint">@color/white</item>
-    </style>
+    
+        <item name="colorSurface">@color/theme_amber_background</item>
+        <item name="colorSurfaceVariant">@color/theme_amber_background</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="colorOnSurfaceVariant">@color/white</item>
+        <item name="colorPrimaryContainer">@color/theme_amber_primary</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+        <item name="colorControlActivated">@color/theme_amber_accent</item></style>
 
-    <style name="AppOceanTheme" parent="Theme.AppCompat.NoActionBar">
+    <style name="AppOceanTheme" parent="Theme.Material3.Dark.NoActionBar">
         <item name="android:windowNoTitle">true</item>
         <item name="android:textColor">@color/white</item>
         <item name="colorPrimary">@color/theme_ocean_primary</item>
@@ -150,9 +179,16 @@
         <item name="colorControlNormal">@color/white</item>
         <item name="android:listViewStyle">@style/OceanListView</item>
         <item name="tint">@color/white</item>
-    </style>
+    
+        <item name="colorSurface">@color/theme_ocean_background</item>
+        <item name="colorSurfaceVariant">@color/theme_ocean_background</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="colorOnSurfaceVariant">@color/white</item>
+        <item name="colorPrimaryContainer">@color/theme_ocean_primary</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+        <item name="colorControlActivated">@color/theme_ocean_accent</item></style>
 
-    <style name="AppForestTheme" parent="Theme.AppCompat.NoActionBar">
+    <style name="AppForestTheme" parent="Theme.Material3.Dark.NoActionBar">
         <item name="android:windowNoTitle">true</item>
         <item name="android:textColor">@color/white</item>
         <item name="colorPrimary">@color/theme_forest_primary</item>
@@ -164,9 +200,16 @@
         <item name="colorControlNormal">@color/white</item>
         <item name="android:listViewStyle">@style/ForestListView</item>
         <item name="tint">@color/white</item>
-    </style>
+    
+        <item name="colorSurface">@color/theme_forest_background</item>
+        <item name="colorSurfaceVariant">@color/theme_forest_background</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="colorOnSurfaceVariant">@color/white</item>
+        <item name="colorPrimaryContainer">@color/theme_forest_primary</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+        <item name="colorControlActivated">@color/theme_forest_accent</item></style>
 
-    <style name="AppSlateTheme" parent="Theme.AppCompat.NoActionBar">
+    <style name="AppSlateTheme" parent="Theme.Material3.Dark.NoActionBar">
         <item name="android:windowNoTitle">true</item>
         <item name="android:textColor">@color/white</item>
         <item name="colorPrimary">@color/theme_slate_primary</item>
@@ -178,9 +221,16 @@
         <item name="colorControlNormal">@color/white</item>
         <item name="android:listViewStyle">@style/SlateListView</item>
         <item name="tint">@color/white</item>
-    </style>
+    
+        <item name="colorSurface">@color/theme_slate_background</item>
+        <item name="colorSurfaceVariant">@color/theme_slate_background</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="colorOnSurfaceVariant">@color/white</item>
+        <item name="colorPrimaryContainer">@color/theme_slate_primary</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+        <item name="colorControlActivated">@color/theme_slate_accent</item></style>
 
-    <style name="AppPlumTheme" parent="Theme.AppCompat.NoActionBar">
+    <style name="AppPlumTheme" parent="Theme.Material3.Dark.NoActionBar">
         <item name="android:windowNoTitle">true</item>
         <item name="android:textColor">@color/white</item>
         <item name="colorPrimary">@color/theme_plum_primary</item>
@@ -192,7 +242,14 @@
         <item name="colorControlNormal">@color/white</item>
         <item name="android:listViewStyle">@style/PlumListView</item>
         <item name="tint">@color/white</item>
-    </style>
+    
+        <item name="colorSurface">@color/theme_plum_background</item>
+        <item name="colorSurfaceVariant">@color/theme_plum_background</item>
+        <item name="colorOnSurface">@color/white</item>
+        <item name="colorOnSurfaceVariant">@color/white</item>
+        <item name="colorPrimaryContainer">@color/theme_plum_primary</item>
+        <item name="colorOnPrimaryContainer">@color/white</item>
+        <item name="colorControlActivated">@color/theme_plum_accent</item></style>
 
     <style name="DarkListView" parent="@android:style/Widget.ListView">
         <item name="android:background">@color/dark_bg</item>
@@ -249,5 +306,23 @@
         <item name="colorAccent">@color/accent</item>
         <item name="android:textColorSecondary">@color/black</item>
     </style>-->
+
+
+    <style name="LatticeFilterRadioButton" parent="Widget.AppCompat.CompoundButton.RadioButton">
+        <item name="android:button">@null</item>
+        <item name="android:background">@drawable/lattice_filter_chip</item>
+        <item name="android:textColor">@color/lattice_filter_text</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:minHeight">40dp</item>
+        <item name="android:paddingLeft">14dp</item>
+        <item name="android:paddingRight">14dp</item>
+        <item name="android:stateListAnimator">@animator/lattice_press_scale</item>
+    </style>
+    <style name="LatticeAppLabel" parent="TextAppearance.AppCompat.Medium">
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
 
 </resources>

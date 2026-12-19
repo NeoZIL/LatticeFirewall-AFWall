@@ -7,7 +7,7 @@
     -->
 
     <!-- main -->
-    <string name="app_name">AFWall+ </string>
+    <string name="app_name">Lattice Firewall</string>
     <!-- set as the app label by make-donate.sh -->
     <string name="app_name_donate" tools:ignore="UnusedResources">AFWall+ (Donate)</string>
     <string name="showrules">Show rules</string>

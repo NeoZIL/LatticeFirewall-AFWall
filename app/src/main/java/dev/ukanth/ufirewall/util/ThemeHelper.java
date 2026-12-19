@@ -6,6 +6,7 @@ import android.content.res.ColorStateList;
 import android.graphics.drawable.Drawable;
 import android.os.Build;
 import android.view.View;
+import android.util.TypedValue;
 import android.view.ViewGroup;
 import android.view.Window;
 import android.view.WindowManager;
@@ -17,6 +18,7 @@ import android.widget.Toast;
 import androidx.appcompat.widget.Toolbar;
 import androidx.cardview.widget.CardView;
 import androidx.core.content.ContextCompat;
+import androidx.core.graphics.ColorUtils;
 import androidx.core.graphics.drawable.DrawableCompat;
 import androidx.core.widget.CompoundButtonCompat;
 
@@ -77,9 +79,21 @@ public final class ThemeHelper {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
             window.clearFlags(WindowManager.LayoutParams.FLAG_TRANSLUCENT_STATUS);
             window.addFlags(WindowManager.LayoutParams.FLAG_DRAWS_SYSTEM_BAR_BACKGROUNDS);
-            int systemBarColor = G.primaryDarkColor(context);
+            int systemBarColor = G.backgroundColor(context);
             window.setStatusBarColor(systemBarColor);
             window.setNavigationBarColor(systemBarColor);
+            int systemUiVisibility = window.getDecorView().getSystemUiVisibility();
+            systemUiVisibility &= ~View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR;
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                systemUiVisibility &= ~View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
+            }
+            if (ColorUtils.calculateLuminance(systemBarColor) > 0.5d) {
+                systemUiVisibility |= View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR;
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                    systemUiVisibility |= View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
+                }
+            }
+            window.getDecorView().setSystemUiVisibility(systemUiVisibility);
         }
     }
 
@@ -93,18 +107,38 @@ public final class ThemeHelper {
         }
     }
 
+    private static int resolveThemeColor(Context context, int attribute, int fallback) {
+        TypedValue value = new TypedValue();
+        if (!context.getTheme().resolveAttribute(attribute, value, true)) {
+            return fallback;
+        }
+        if (value.resourceId != 0) {
+            return ContextCompat.getColor(context, value.resourceId);
+        }
+        return value.data;
+    }
+
     private static void applyToView(View view, Context context) {
+        int surfaceColor = resolveThemeColor(
+                context,
+                com.google.android.material.R.attr.colorSurface,
+                G.backgroundColor(context));
+        int onSurfaceColor = resolveThemeColor(
+                context,
+                com.google.android.material.R.attr.colorOnSurface,
+                G.textPrimaryColor(context));
+
         if (view instanceof Toolbar) {
             Toolbar toolbar = (Toolbar) view;
-            toolbar.setBackgroundColor(G.primaryColor(context));
-            toolbar.setTitleTextColor(G.textPrimaryColor(context));
+            toolbar.setBackgroundColor(surfaceColor);
+            toolbar.setTitleTextColor(onSurfaceColor);
             toolbar.setSubtitleTextColor(G.textSecondaryColor(context));
         } else if (view instanceof CardView) {
-            ((CardView) view).setCardBackgroundColor(G.backgroundColor(context));
+            ((CardView) view).setCardBackgroundColor(surfaceColor);
         } else if (view instanceof ListView) {
             view.setBackgroundColor(G.backgroundColor(context));
         } else if (view instanceof TextView) {
-            ((TextView) view).setTextColor(G.textPrimaryColor(context));
+            ((TextView) view).setTextColor(onSurfaceColor);
         }
 
         if (view instanceof CompoundButton) {
