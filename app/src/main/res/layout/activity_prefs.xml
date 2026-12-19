@@ -2,15 +2,14 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="?attr/itemBackground"
     android:orientation="vertical"
     android:fitsSystemWindows="true">
-
     <androidx.appcompat.widget.Toolbar
-        android:layout_width="match_parent"
-        android:layout_height="?attr/actionBarSize"
-        android:minHeight="?attr/actionBarSize"
         android:id="@+id/toolbar"
-        android:background="?attr/colorPrimary">
-
-    </androidx.appcompat.widget.Toolbar>
+        android:layout_width="match_parent"
+        android:layout_height="68dp"
+        android:minHeight="68dp"
+        android:background="?attr/colorSurface"
+        android:elevation="0dp"/>
 </LinearLayout>
