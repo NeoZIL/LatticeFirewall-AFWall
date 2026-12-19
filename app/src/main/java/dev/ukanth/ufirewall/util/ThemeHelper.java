@@ -6,6 +6,7 @@ import android.content.res.ColorStateList;
 import android.graphics.drawable.Drawable;
 import android.os.Build;
 import android.view.View;
+import android.util.TypedValue;
 import android.view.ViewGroup;
 import android.view.Window;
 import android.view.WindowManager;
@@ -106,18 +107,38 @@ public final class ThemeHelper {
         }
     }
 
+    private static int resolveThemeColor(Context context, int attribute, int fallback) {
+        TypedValue value = new TypedValue();
+        if (!context.getTheme().resolveAttribute(attribute, value, true)) {
+            return fallback;
+        }
+        if (value.resourceId != 0) {
+            return ContextCompat.getColor(context, value.resourceId);
+        }
+        return value.data;
+    }
+
     private static void applyToView(View view, Context context) {
+        int surfaceColor = resolveThemeColor(
+                context,
+                com.google.android.material.R.attr.colorSurface,
+                G.backgroundColor(context));
+        int onSurfaceColor = resolveThemeColor(
+                context,
+                com.google.android.material.R.attr.colorOnSurface,
+                G.textPrimaryColor(context));
+
         if (view instanceof Toolbar) {
             Toolbar toolbar = (Toolbar) view;
-            toolbar.setBackgroundColor(G.primaryColor(context));
-            toolbar.setTitleTextColor(G.textPrimaryColor(context));
+            toolbar.setBackgroundColor(surfaceColor);
+            toolbar.setTitleTextColor(onSurfaceColor);
             toolbar.setSubtitleTextColor(G.textSecondaryColor(context));
         } else if (view instanceof CardView) {
-            ((CardView) view).setCardBackgroundColor(G.backgroundColor(context));
+            ((CardView) view).setCardBackgroundColor(surfaceColor);
         } else if (view instanceof ListView) {
             view.setBackgroundColor(G.backgroundColor(context));
         } else if (view instanceof TextView) {
-            ((TextView) view).setTextColor(G.textPrimaryColor(context));
+            ((TextView) view).setTextColor(onSurfaceColor);
         }
 
         if (view instanceof CompoundButton) {
