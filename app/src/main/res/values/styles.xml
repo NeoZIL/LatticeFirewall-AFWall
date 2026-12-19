@@ -27,7 +27,7 @@
     <style name="TextMedium" parent="@android:style/TextAppearance.DeviceDefault.Medium" />
 
 
-    <style name="AppLightTheme" parent="Theme.AppCompat.Light.NoActionBar">
+    <style name="AppLightTheme" parent="Theme.Material3.Light.NoActionBar">
         <item name="android:windowNoTitle">true</item>
         <item name="android:textColor">@color/lattice_on_surface</item>
         <item name="colorPrimary">@color/lattice_primary</item>
@@ -53,7 +53,7 @@
     </style>
 
     <!-- High-contrast light theme for E-paper displays (Issue #1308) -->
-    <style name="AppLightHighContrastTheme" parent="Theme.AppCompat.Light.NoActionBar">
+    <style name="AppLightHighContrastTheme" parent="Theme.Material3.Light.NoActionBar">
         <item name="android:windowNoTitle">true</item>
         <item name="android:textColor">@color/black</item>
 
@@ -95,7 +95,7 @@
     <!-- Dark style for all standard Locale and Locale plug-in Activity instances -->
     <style name="Theme.Locale.Dark" parent="android:Theme" />
 
-    <style name="AppDarkTheme" parent="Theme.AppCompat.NoActionBar">
+    <style name="AppDarkTheme" parent="Theme.Material3.Dark.NoActionBar">
         <item name="android:windowNoTitle">true</item>
         <item name="android:textColor">@color/lattice_dark_on_surface</item>
         <item name="colorPrimary">@color/lattice_dark_primary</item>
@@ -122,7 +122,7 @@
 
 
 
-    <style name="AppBlackTheme" parent="Theme.AppCompat.NoActionBar">
+    <style name="AppBlackTheme" parent="Theme.Material3.Dark.NoActionBar">
         <item name="android:windowNoTitle">true</item>
         <item name="android:textColor">@color/white</item>
         <item name="colorPrimary">@color/lattice_dark_primary</item>
@@ -146,7 +146,7 @@
     </style>
 
 
-    <style name="AppAmberTheme" parent="Theme.AppCompat.NoActionBar">
+    <style name="AppAmberTheme" parent="Theme.Material3.Dark.NoActionBar">
         <item name="android:windowNoTitle">true</item>
         <item name="android:textColor">@color/white</item>
         <item name="colorPrimary">@color/theme_amber_primary</item>
@@ -167,7 +167,7 @@
         <item name="colorOnPrimaryContainer">@color/white</item>
         <item name="colorControlActivated">@color/theme_amber_accent</item></style>
 
-    <style name="AppOceanTheme" parent="Theme.AppCompat.NoActionBar">
+    <style name="AppOceanTheme" parent="Theme.Material3.Dark.NoActionBar">
         <item name="android:windowNoTitle">true</item>
         <item name="android:textColor">@color/white</item>
         <item name="colorPrimary">@color/theme_ocean_primary</item>
@@ -188,7 +188,7 @@
         <item name="colorOnPrimaryContainer">@color/white</item>
         <item name="colorControlActivated">@color/theme_ocean_accent</item></style>
 
-    <style name="AppForestTheme" parent="Theme.AppCompat.NoActionBar">
+    <style name="AppForestTheme" parent="Theme.Material3.Dark.NoActionBar">
         <item name="android:windowNoTitle">true</item>
         <item name="android:textColor">@color/white</item>
         <item name="colorPrimary">@color/theme_forest_primary</item>
@@ -209,7 +209,7 @@
         <item name="colorOnPrimaryContainer">@color/white</item>
         <item name="colorControlActivated">@color/theme_forest_accent</item></style>
 
-    <style name="AppSlateTheme" parent="Theme.AppCompat.NoActionBar">
+    <style name="AppSlateTheme" parent="Theme.Material3.Dark.NoActionBar">
         <item name="android:windowNoTitle">true</item>
         <item name="android:textColor">@color/white</item>
         <item name="colorPrimary">@color/theme_slate_primary</item>
@@ -230,7 +230,7 @@
         <item name="colorOnPrimaryContainer">@color/white</item>
         <item name="colorControlActivated">@color/theme_slate_accent</item></style>
 
-    <style name="AppPlumTheme" parent="Theme.AppCompat.NoActionBar">
+    <style name="AppPlumTheme" parent="Theme.Material3.Dark.NoActionBar">
         <item name="android:windowNoTitle">true</item>
         <item name="android:textColor">@color/white</item>
         <item name="colorPrimary">@color/theme_plum_primary</item>
