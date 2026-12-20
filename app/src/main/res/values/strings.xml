@@ -824,4 +824,13 @@
     <string name="host_resolve_failed">Can\'t resolve the host for %1$s (%2$d ms)</string>
     <string name="import_invalid">The file doesn\'t contain AFWall+ data</string>
     <string name="import_empty">The file is empty</string>
+
+    <string name="lattice_home_eyebrow">LATTICE FIREWALL</string>
+    <string name="lattice_home_title">Your apps. Your rules.</string>
+    <string name="lattice_home_subtitle">Choose where each app can connect.</string>
+    <string name="lattice_global_heading">Global network controls</string>
+    <string name="lattice_global_subtitle">Quick access to network-wide settings</string>
+    <string name="lattice_apps_heading">Applications</string>
+    <string name="lattice_apps_subtitle">Tap an app for details · Set access below</string>
+    <string name="lattice_app_network_label">NETWORK PERMISSIONS</string>
 </resources>
